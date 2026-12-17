@@ -6,7 +6,7 @@ Prism Labs brings scene editing, simulation, and playtesting into one workspace.
 
 ## Download
 
-Prism Labs is free to download and use. **A public build is not available yet.** Official builds and their release notes will be posted on the [Releases page](https://github.com/codysumpter-cloud/prismlabs/releases). This public repository is for release information, not development source. GitHub's **Code → Download ZIP** only downloads the repository files, not the app.
+Prism Labs is free to download and use. **[Download Prism Labs 69 Early Access (.zip)](https://github.com/codysumpter-cloud/prismlabs/releases/download/v0.1.0-early-access.69/Prism-Labs-69-Early-Access.zip)** · [Release notes](https://github.com/codysumpter-cloud/prismlabs/releases/tag/v0.1.0-early-access.69). This public repository is for release information, not development source. GitHub's **Code → Download ZIP** only downloads the repository files, not the app.
 
 ## Open a release
 
